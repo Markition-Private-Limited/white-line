@@ -51,7 +51,7 @@ function AnimatedStat({
 
   return (
     <motion.div
-      className="relative z-10 text-center lg:text-left"
+      className="relative z-10 text-center"
       initial={{ opacity: 0, y: 18 }}
       animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 18 }}
       transition={{ duration: 0.7, delay: 0.35 + delay * 0.13, ease: 'easeOut' }}
@@ -60,7 +60,7 @@ function AnimatedStat({
         className="text-white"
         style={{
           fontFamily: 'Montserrat, sans-serif',
-          fontWeight: 700,
+          fontWeight: 600,
           fontSize: 'clamp(36px, 4vw, 56px)',
           lineHeight: 1.1,
         }}
