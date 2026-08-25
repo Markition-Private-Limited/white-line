@@ -9,7 +9,6 @@ import ServicesSection from '../components/ServicesSection'
 import JourneySection from '../components/JourneySection'
 import WhyChooseSection from '../components/WhyChooseSection'
 import heroBanner from '../assets/home/home_banner.png'
-import card1 from '../assets/home/home_page_banner_Sub_images/1.jpg'
 import card2 from '../assets/home/home_page_banner_Sub_images/2.jpg'
 import card3 from '../assets/home/home_page_banner_Sub_images/3.jpg'
 import card4 from '../assets/home/home_page_banner_Sub_images/4.jpg'
@@ -17,7 +16,7 @@ import card5 from '../assets/home/home_page_banner_Sub_images/5.jpg'
 import Navbar from '../layouts/Navbar'
 
 const services = [
-  { img: card1, title: 'Airport Transfer', desc: 'Airport pickups and drop-offs.' },
+  { img: card4, title: 'Airport Transfer', desc: 'Airport pickups and drop-offs.' },
   { img: card2, title: 'One Way Ride', desc: 'Simple point-to-point travel.' },
   { img: card3, title: 'City-to-City', desc: 'Comfortable intercity travel.' },
   { img: card4, title: 'Day Service', desc: 'Full-day vehicle block.' },
