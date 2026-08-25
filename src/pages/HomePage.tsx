@@ -9,6 +9,7 @@ import ServicesSection from '../components/ServicesSection'
 import JourneySection from '../components/JourneySection'
 import WhyChooseSection from '../components/WhyChooseSection'
 import heroBanner from '../assets/home/home_banner.png'
+import card1 from '../assets/home/home_page_banner_Sub_images/1.jpg'
 import card2 from '../assets/home/home_page_banner_Sub_images/2.jpg'
 import card3 from '../assets/home/home_page_banner_Sub_images/3.jpg'
 import card4 from '../assets/home/home_page_banner_Sub_images/4.jpg'
@@ -19,7 +20,7 @@ const services = [
   { img: card4, title: 'Airport Transfer', desc: 'Airport pickups and drop-offs.' },
   { img: card2, title: 'One Way Ride', desc: 'Simple point-to-point travel.' },
   { img: card3, title: 'City-to-City', desc: 'Comfortable intercity travel.' },
-  { img: card4, title: 'Day Service', desc: 'Full-day vehicle block.' },
+  { img: card1, title: 'Day Service', desc: 'Full-day vehicle block.' },
   { img: card5, title: 'Hourly Chauffeur', desc: 'Keep your chauffeur by the hour.' },
 ]
 
@@ -152,7 +153,7 @@ export default function HomePage() {
             <span className="font-extrabold italic">Purpose &amp; Precision.</span>
           </motion.h1>
           <motion.p
-            className="max-w-md text-sm leading-relaxed text-white/70 sm:text-base"
+            className="max-w-xl text-sm leading-relaxed text-white/70 sm:text-base"
             style={{ fontFamily: 'Inter, sans-serif' }}
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}

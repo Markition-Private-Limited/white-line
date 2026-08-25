@@ -46,7 +46,7 @@ export default function Navbar() {
           style={{ background: 'transparent', border: '1px solid #4A4F4B' }}
         >
           {/* Logo */}
-          <div className="flex items-center gap-2.5">
+          <NavLink to="/" className="flex items-center gap-2.5">
             <img src={logoSvg} alt="White Line logo" style={{ width: 28, height: 30, filter: 'brightness(0) invert(1)' }} />
             <span
               className="text-white font-semibold tracking-[0.18em] text-sm uppercase"
@@ -54,7 +54,7 @@ export default function Navbar() {
             >
               White Line
             </span>
-          </div>
+          </NavLink>
 
           {/* Desktop nav links */}
           <ul className="hidden lg:flex items-center gap-7 list-none m-0 p-0">
@@ -144,7 +144,7 @@ export default function Navbar() {
             >
               {/* Header */}
               <div className="flex items-center justify-between px-7 pt-8 pb-8">
-                <div className="flex items-center gap-2.5">
+                <NavLink to="/" onClick={() => setDrawerOpen(false)} className="flex items-center gap-2.5">
                   <img src={logoSvg} alt="White Line logo" style={{ width: 24, height: 26, filter: 'brightness(0) invert(1)' }} />
                   <span
                     className="text-white font-semibold tracking-[0.18em] text-xs uppercase"
@@ -152,7 +152,7 @@ export default function Navbar() {
                   >
                     White Line
                   </span>
-                </div>
+                </NavLink>
 
                 <motion.button
                   onClick={() => setDrawerOpen(false)}
